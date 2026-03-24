@@ -1,0 +1,26 @@
+# Xcode
+build/
+DerivedData/
+*.xcarchive/
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+*.xcuserstate
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Sensitive files
+*.p12
+*.mobileprovision
+*.pem
+
+# Backup files
+*.bak

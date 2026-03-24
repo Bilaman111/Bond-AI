@@ -1,0 +1,721 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2842AE4DE04BE555766118C0 /* Pods_Bond.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AFBCD013215272E29722F3A /* Pods_Bond.framework */; };
+		499A18D32F0078F100AF8F8A /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 499A177F2F004FD600AF8F8A /* RevenueCat */; };
+		499A18D42F0078F100AF8F8A /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = 499A17802F004FD700AF8F8A /* RevenueCatUI */; };
+		49E826062F47AB8600C892FC /* TikTokBusinessSDK 2.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49E826052F47AB8600C892FC /* TikTokBusinessSDK 2.xcframework */; };
+		49E826072F47AB8600C892FC /* TikTokBusinessSDK 2.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 49E826052F47AB8600C892FC /* TikTokBusinessSDK 2.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		499A17002EFC5B0300AF8F8A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 499A16EA2EFC5B0100AF8F8A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 499A16F12EFC5B0100AF8F8A;
+			remoteInfo = Bond;
+		};
+		499A170A2EFC5B0300AF8F8A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 499A16EA2EFC5B0100AF8F8A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 499A16F12EFC5B0100AF8F8A;
+			remoteInfo = Bond;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		49E826082F47AB8600C892FC /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				49E826072F47AB8600C892FC /* TikTokBusinessSDK 2.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0AFBCD013215272E29722F3A /* Pods_Bond.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Bond.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		0D063AC8518C7ED1F32EFEAC /* Pods-Bond.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Bond.debug.xcconfig"; path = "Target Support Files/Pods-Bond/Pods-Bond.debug.xcconfig"; sourceTree = "<group>"; };
+		499A16F22EFC5B0100AF8F8A /* Bond.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bond.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		499A16FF2EFC5B0300AF8F8A /* BondTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BondTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		499A17092EFC5B0300AF8F8A /* BondUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BondUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		49E821C02F47A14A00C892FC /* TikTokBusinessSDK-1.6.0.xcframework.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; name = "TikTokBusinessSDK-1.6.0.xcframework.zip"; path = "../../../Downloads/TikTokBusinessSDK-1.6.0.xcframework.zip"; sourceTree = "<group>"; };
+		49E826052F47AB8600C892FC /* TikTokBusinessSDK 2.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = "TikTokBusinessSDK 2.xcframework"; path = "../../../Documents/TikTokBusinessSDK 2.xcframework"; sourceTree = "<group>"; };
+		B263AB3EFF1B30B8DB56D7F6 /* Pods-Bond.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Bond.release.xcconfig"; path = "Target Support Files/Pods-Bond/Pods-Bond.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		49E8260C2F47ADED00C892FC /* Exceptions for "Bond" folder in "Bond" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 499A16F12EFC5B0100AF8F8A /* Bond */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		499A16F42EFC5B0100AF8F8A /* Bond */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				49E8260C2F47ADED00C892FC /* Exceptions for "Bond" folder in "Bond" target */,
+			);
+			path = Bond;
+			sourceTree = "<group>";
+		};
+		499A17022EFC5B0300AF8F8A /* BondTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BondTests;
+			sourceTree = "<group>";
+		};
+		499A170C2EFC5B0300AF8F8A /* BondUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BondUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		499A16EF2EFC5B0100AF8F8A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49E826062F47AB8600C892FC /* TikTokBusinessSDK 2.xcframework in Frameworks */,
+				499A18D42F0078F100AF8F8A /* RevenueCatUI in Frameworks */,
+				499A18D32F0078F100AF8F8A /* RevenueCat in Frameworks */,
+				2842AE4DE04BE555766118C0 /* Pods_Bond.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		499A16FC2EFC5B0300AF8F8A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		499A17062EFC5B0300AF8F8A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		499A16E92EFC5B0100AF8F8A = {
+			isa = PBXGroup;
+			children = (
+				499A16F42EFC5B0100AF8F8A /* Bond */,
+				499A17022EFC5B0300AF8F8A /* BondTests */,
+				499A170C2EFC5B0300AF8F8A /* BondUITests */,
+				49E821BF2F47A14900C892FC /* Frameworks */,
+				499A16F32EFC5B0100AF8F8A /* Products */,
+				B2F511BA0E1719FB4EE2E2EB /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		499A16F32EFC5B0100AF8F8A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				499A16F22EFC5B0100AF8F8A /* Bond.app */,
+				499A16FF2EFC5B0300AF8F8A /* BondTests.xctest */,
+				499A17092EFC5B0300AF8F8A /* BondUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		49E821BF2F47A14900C892FC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				49E826052F47AB8600C892FC /* TikTokBusinessSDK 2.xcframework */,
+				49E821C02F47A14A00C892FC /* TikTokBusinessSDK-1.6.0.xcframework.zip */,
+				0AFBCD013215272E29722F3A /* Pods_Bond.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B2F511BA0E1719FB4EE2E2EB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0D063AC8518C7ED1F32EFEAC /* Pods-Bond.debug.xcconfig */,
+				B263AB3EFF1B30B8DB56D7F6 /* Pods-Bond.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		499A16F12EFC5B0100AF8F8A /* Bond */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 499A17132EFC5B0300AF8F8A /* Build configuration list for PBXNativeTarget "Bond" */;
+			buildPhases = (
+				8079388FF1B0711D265D26D9 /* [CP] Check Pods Manifest.lock */,
+				499A16EE2EFC5B0100AF8F8A /* Sources */,
+				499A16EF2EFC5B0100AF8F8A /* Frameworks */,
+				499A16F02EFC5B0100AF8F8A /* Resources */,
+				49E826082F47AB8600C892FC /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				499A16F42EFC5B0100AF8F8A /* Bond */,
+			);
+			name = Bond;
+			packageProductDependencies = (
+				499A177F2F004FD600AF8F8A /* RevenueCat */,
+				499A17802F004FD700AF8F8A /* RevenueCatUI */,
+			);
+			productName = Bond;
+			productReference = 499A16F22EFC5B0100AF8F8A /* Bond.app */;
+			productType = "com.apple.product-type.application";
+		};
+		499A16FE2EFC5B0300AF8F8A /* BondTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 499A17162EFC5B0300AF8F8A /* Build configuration list for PBXNativeTarget "BondTests" */;
+			buildPhases = (
+				499A16FB2EFC5B0300AF8F8A /* Sources */,
+				499A16FC2EFC5B0300AF8F8A /* Frameworks */,
+				499A16FD2EFC5B0300AF8F8A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				499A17012EFC5B0300AF8F8A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				499A17022EFC5B0300AF8F8A /* BondTests */,
+			);
+			name = BondTests;
+			productName = BondTests;
+			productReference = 499A16FF2EFC5B0300AF8F8A /* BondTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		499A17082EFC5B0300AF8F8A /* BondUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 499A17192EFC5B0300AF8F8A /* Build configuration list for PBXNativeTarget "BondUITests" */;
+			buildPhases = (
+				499A17052EFC5B0300AF8F8A /* Sources */,
+				499A17062EFC5B0300AF8F8A /* Frameworks */,
+				499A17072EFC5B0300AF8F8A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				499A170B2EFC5B0300AF8F8A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				499A170C2EFC5B0300AF8F8A /* BondUITests */,
+			);
+			name = BondUITests;
+			productName = BondUITests;
+			productReference = 499A17092EFC5B0300AF8F8A /* BondUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		499A16EA2EFC5B0100AF8F8A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					499A16F12EFC5B0100AF8F8A = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					499A16FE2EFC5B0300AF8F8A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 499A16F12EFC5B0100AF8F8A;
+					};
+					499A17082EFC5B0300AF8F8A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 499A16F12EFC5B0100AF8F8A;
+					};
+				};
+			};
+			buildConfigurationList = 499A16ED2EFC5B0100AF8F8A /* Build configuration list for PBXProject "Bond" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 499A16E92EFC5B0100AF8F8A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				499A177E2F004FD500AF8F8A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+				49E821BE2F479AAF00C892FC /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 499A16F32EFC5B0100AF8F8A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				499A16F12EFC5B0100AF8F8A /* Bond */,
+				499A16FE2EFC5B0300AF8F8A /* BondTests */,
+				499A17082EFC5B0300AF8F8A /* BondUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		499A16F02EFC5B0100AF8F8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		499A16FD2EFC5B0300AF8F8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		499A17072EFC5B0300AF8F8A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		8079388FF1B0711D265D26D9 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Bond-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		499A16EE2EFC5B0100AF8F8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		499A16FB2EFC5B0300AF8F8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		499A17052EFC5B0300AF8F8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		499A17012EFC5B0300AF8F8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 499A16F12EFC5B0100AF8F8A /* Bond */;
+			targetProxy = 499A17002EFC5B0300AF8F8A /* PBXContainerItemProxy */;
+		};
+		499A170B2EFC5B0300AF8F8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 499A16F12EFC5B0100AF8F8A /* Bond */;
+			targetProxy = 499A170A2EFC5B0300AF8F8A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		499A17112EFC5B0300AF8F8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 79LHNN8ZA8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		499A17122EFC5B0300AF8F8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 79LHNN8ZA8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		499A17142EFC5B0300AF8F8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0D063AC8518C7ED1F32EFEAC /* Pods-Bond.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 79LHNN8ZA8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Bond/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Bond;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Bond uses your camera to take photos for connection profiles.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Bond uses your location to suggest local date ideas and events near you.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Bond uses photos to personalize your connections with profile pictures.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This identifier will be used to deliver personalized ads to you and measure ad effectiveness.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3;
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = io.Bond.Bond;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		499A17152EFC5B0300AF8F8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B263AB3EFF1B30B8DB56D7F6 /* Pods-Bond.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Bond/BondRelease.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 79LHNN8ZA8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Bond/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Bond;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Bond uses your camera to take photos for connection profiles.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Bond uses your location to suggest local date ideas and events near you.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Bond uses photos to personalize your connections with profile pictures.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This identifier will be used to deliver personalized ads to you and measure ad effectiveness.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.Bond.Bond;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		499A17172EFC5B0300AF8F8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 79LHNN8ZA8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = io.Bond.BondTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bond.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bond";
+			};
+			name = Debug;
+		};
+		499A17182EFC5B0300AF8F8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 79LHNN8ZA8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = io.Bond.BondTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bond.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Bond";
+			};
+			name = Release;
+		};
+		499A171A2EFC5B0300AF8F8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 79LHNN8ZA8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = io.Bond.BondUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Bond;
+			};
+			name = Debug;
+		};
+		499A171B2EFC5B0300AF8F8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 79LHNN8ZA8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = io.Bond.BondUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Bond;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		499A16ED2EFC5B0100AF8F8A /* Build configuration list for PBXProject "Bond" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				499A17112EFC5B0300AF8F8A /* Debug */,
+				499A17122EFC5B0300AF8F8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		499A17132EFC5B0300AF8F8A /* Build configuration list for PBXNativeTarget "Bond" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				499A17142EFC5B0300AF8F8A /* Debug */,
+				499A17152EFC5B0300AF8F8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		499A17162EFC5B0300AF8F8A /* Build configuration list for PBXNativeTarget "BondTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				499A17172EFC5B0300AF8F8A /* Debug */,
+				499A17182EFC5B0300AF8F8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		499A17192EFC5B0300AF8F8A /* Build configuration list for PBXNativeTarget "BondUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				499A171A2EFC5B0300AF8F8A /* Debug */,
+				499A171B2EFC5B0300AF8F8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		499A177E2F004FD500AF8F8A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.52.0;
+			};
+		};
+		49E821BE2F479AAF00C892FC /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.8;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		499A177F2F004FD600AF8F8A /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 499A177E2F004FD500AF8F8A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+		499A17802F004FD700AF8F8A /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 499A177E2F004FD500AF8F8A /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCatUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 499A16EA2EFC5B0100AF8F8A /* Project object */;
+}
